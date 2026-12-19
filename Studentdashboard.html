@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="Studentdashboard.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside>
+        <h2>Academy Portal</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#courses">My Courses</a>
+            <a href="#exams">My Exams</a>
+        </nav>
+    </aside>
+
+    <main id="dashboard">
+
+        <header>
+            <h1>Welcome back, Rana! 👋</h1>
+            <p>Here is your learning dashboard.</p>
+        </header>
+
+        <!-- Student Information -->
+        <section class="profile">
+            <div class="avatar">RA</div>
+
+            <div>
+                <h2>Rana Ahmed</h2>
+                <p>Student ID: ST-2026-014</p>
+            </div>
+
+            <div class="info">
+                <p>Email: rana@email.com</p>
+                <p>Phone: +20 100 123 4567</p>
+                <p>Department: Computer Science</p>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="courseCount">3</h2>
+                <p>Enrolled Courses</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="examCount">2</h2>
+                <p>Available Exams</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completedCount">1</h2>
+                <p>Completed Courses</p>
+            </div>
+        </section>
+
+        <!-- Courses -->
+        <section id="courses">
+            <h2>My Courses</h2>
+            <div class="courses-container" id="coursesContainer"></div>
+        </section>
+
+        <!-- Exams -->
+        <section id="exams">
+            <h2>Available Exams</h2>
+            <div class="exams-container" id="examsContainer"></div>
+        </section>
+
+    </main>
+</div>
+
+<!-- Exam Modal -->
+<div class="modal" id="examModal">
+    <div class="modal-content">
+        <h2 id="examTitle">Exam</h2>
+        <p id="examDetails"></p>
+
+        <h3>Sample Question</h3>
+        <p>Which of the following is used to store data?</p>
+
+        <label><input type="radio" name="answer"> Database</label>
+        <label><input type="radio" name="answer"> Browser</label>
+        <label><input type="radio" name="answer"> Keyboard</label>
+
+        <button id="closeExam">Close</button>
+    </div>
+</div>
+
+<script src="Studentdashboard.js"></script>
+
+</body>
+</html>
